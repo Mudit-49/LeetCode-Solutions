@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2544-alternating-digit-sum](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2652-sum-multiples) |
 ## Two Pointers
 |  |
