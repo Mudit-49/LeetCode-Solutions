@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [1844-replace-all-digits-with-characters](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
