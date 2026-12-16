@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2544-alternating-digit-sum](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2652-sum-multiples) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1952-three-divisors) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Prime Factorization
 |  |
 | ------- |
