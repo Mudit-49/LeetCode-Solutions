@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0202-happy-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0541-reverse-string-ii](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Greedy
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0541-reverse-string-ii](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [1844-replace-all-digits-with-characters](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
