@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1929-concatenation-of-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 ## Hash Table
 |  |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0541-reverse-string-ii](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [1844-replace-all-digits-with-characters](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
