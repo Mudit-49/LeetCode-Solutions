@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2256-minimum-average-difference](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [2256-minimum-average-difference](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
 ## Counting Sort
 |  |
