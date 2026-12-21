@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2652-sum-multiples) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3870-count-commas-in-range](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Two Pointers
 |  |
