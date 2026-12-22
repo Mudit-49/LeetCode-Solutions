@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [0728-self-dividing-numbers](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [1952-three-divisors](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1952-three-divisors) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2485-find-the-pivot-integer](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2544-alternating-digit-sum](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2544-alternating-digit-sum) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1952-three-divisors) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Number Theory
 |  |
