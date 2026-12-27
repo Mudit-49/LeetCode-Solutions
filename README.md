@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Mudit-49/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
